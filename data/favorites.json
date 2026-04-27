@@ -1,0 +1,17 @@
+[
+    {
+        "user_id": "patient_69c6ad951e654",
+        "doctor_id": "doctor_69c6aded74aba",
+        "doctor_name": "Dr. John Doe"
+    },
+    {
+        "user_id": "patient_69c9f6dc61410",
+        "doctor_id": "doctor_69c9f44c59963",
+        "doctor_name": "DR.Liju Antony"
+    },
+    {
+        "user_id": "patient_69ee51aeee768",
+        "doctor_id": "doctor_69c9f133950d9",
+        "doctor_name": "DR.S.P.Manoj"
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "id": "emg_1",
+        "patient": "Jane Doe",
+        "status": "resolved",
+        "time": "2026-03-28 10:00"
+    },
+    {
+        "id": "emg_2",
+        "patient": "John Smith",
+        "status": "resolved",
+        "time": "2026-03-27 15:30"
+    }
+]

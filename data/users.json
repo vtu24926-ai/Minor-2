@@ -1,0 +1,164 @@
+[
+    {
+        "id": "admin_001",
+        "username": "admin",
+        "fullname": "System Admin",
+        "email": "admin@telemed.com",
+        "password": "admin123",
+        "role": "admin",
+        "status": "approved"
+    },
+    {
+        "id": "patient_69c74d5cefbde",
+        "username": "patient11",
+        "fullname": "dinu",
+        "email": "dinu@gmail.com",
+        "password": "123456",
+        "role": "patient",
+        "status": "approved",
+        "available": null
+    },
+    {
+        "id": "patient_69c9ed02819f6",
+        "fullname": "syam",
+        "email": "syam@gmail.com",
+        "password": "123456",
+        "role": "patient",
+        "status": "approved",
+        "available": null
+    },
+    {
+        "id": "doctor_69c9f133950d9",
+        "fullname": "DR.S.P.Manoj",
+        "email": "manoj@gmail.com",
+        "password": "123456",
+        "role": "doctor",
+        "status": "approved",
+        "available": true,
+        "specialization": "ENT ORTHO",
+        "favorites": []
+    },
+    {
+        "id": "doctor_69c9f19fec7e4",
+        "fullname": "DR.M.Kushal",
+        "email": "kushal@gmail.com",
+        "password": "123456",
+        "role": "doctor",
+        "status": "approved",
+        "available": true,
+        "specialization": "Physiotherapist"
+    },
+    {
+        "id": "doctor_69c9f25ebb515",
+        "fullname": "DR.Chaitra",
+        "email": "chaitra@gmail.com",
+        "password": "123456",
+        "role": "doctor",
+        "status": "pending",
+        "available": true,
+        "specialization": "Physician"
+    },
+    {
+        "id": "doctor_69c9f29e3dcc2",
+        "fullname": "DR.Mukunthan",
+        "email": "mukunthan@gmail.com",
+        "password": "123456",
+        "role": "doctor",
+        "status": "pending",
+        "available": true,
+        "specialization": "Trauma "
+    },
+    {
+        "id": "doctor_69c9f2f31a29a",
+        "fullname": "DR.Sethuram",
+        "email": "sethuram@gmail.com",
+        "password": "123456",
+        "role": "doctor",
+        "status": "approved",
+        "available": true,
+        "specialization": "Child Specialist"
+    },
+    {
+        "id": "doctor_69c9f35251d54",
+        "fullname": "DR.Niveditha",
+        "email": "niveditha@gmail.com",
+        "password": "123456",
+        "role": "doctor",
+        "status": "approved",
+        "available": true,
+        "specialization": "Gynaecologist"
+    },
+    {
+        "id": "doctor_69c9f39be64bd",
+        "fullname": "DR.Jithin",
+        "email": "jithin@gmail.com",
+        "password": "123456",
+        "role": "doctor",
+        "status": "pending",
+        "available": true,
+        "specialization": "Orthopedics"
+    },
+    {
+        "id": "doctor_69c9f3d8b0b98",
+        "fullname": "DR.Vasudevan",
+        "email": "vasudevan@gmail.com",
+        "password": "123456",
+        "role": "doctor",
+        "status": "approved",
+        "available": true,
+        "specialization": "Dermatologist"
+    },
+    {
+        "id": "doctor_69c9f41ebd2cb",
+        "fullname": "DR.Pratap Chandran",
+        "email": "pratap@gmail.com",
+        "password": "123456",
+        "role": "doctor",
+        "status": "approved",
+        "available": true,
+        "specialization": "Dentist"
+    },
+    {
+        "id": "doctor_69c9f44c59963",
+        "fullname": "DR.Liju Antony",
+        "email": "antony@gmail.com",
+        "password": "123456",
+        "role": "doctor",
+        "status": "approved",
+        "available": true,
+        "specialization": "Cardiology"
+    },
+    {
+        "id": "patient_69c9f6dc61410",
+        "username": "Hari",
+        "fullname": "Harish Chandran",
+        "email": "hari@gmail.com",
+        "password": "123456",
+        "role": "patient",
+        "status": "approved",
+        "available": null,
+        "specialization": null
+    },
+    {
+        "id": "patient_69ea5cd33c530",
+        "username": "tharun",
+        "fullname": "THARUN",
+        "email": "tharun@gmail.com",
+        "password": "123456",
+        "role": "patient",
+        "status": "approved",
+        "available": null,
+        "specialization": null
+    },
+    {
+        "id": "patient_69ee51aeee768",
+        "username": "mahi",
+        "fullname": "mahi",
+        "email": "mahi@gmail.com",
+        "password": "123456",
+        "role": "patient",
+        "status": "approved",
+        "available": null,
+        "specialization": null
+    }
+]

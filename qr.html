@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Scan QR Code</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f3f4f6;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            text-align: center;
+        }
+        h1 {
+            color: #1f2937;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        img {
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 10px;
+        }
+        .link {
+            margin-top: 1.5rem;
+            font-size: 1.1rem;
+            color: #4b5563;
+        }
+        a {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Scan to Open on Mobile</h1>
+        <p>Make sure your device is connected to the same Wi-Fi network.</p>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=http://172.20.16.255/Minor/" alt="QR Code">
+        <div class="link">
+            Or visit:<br>
+            <a href="http://172.20.16.255/Minor/" target="_blank">http://172.20.16.255/Minor/</a>
+        </div>
+    </div>
+</body>
+</html>

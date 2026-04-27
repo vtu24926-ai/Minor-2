@@ -1,0 +1,22 @@
+[
+    {
+        "id": "rx_69c9f7c502c36",
+        "doctor": "DR.Liju Antony",
+        "doctor_id": "doctor_69c9f44c59963",
+        "patient": "Harish Chandran",
+        "patient_id": "patient_69c9f6dc61410",
+        "file": "uploads\/prescriptions\/1774843845_pres.jpg",
+        "original_name": "pres.jpg",
+        "time": "2026-03-30 06:10:45"
+    },
+    {
+        "id": "rx_69ef123ebc860",
+        "doctor": "DR.S.P.Manoj",
+        "doctor_id": "doctor_69c9f133950d9",
+        "patient": "THARUN",
+        "patient_id": "patient_69ea5cd33c530",
+        "file": "uploads\/prescriptions\/1777275454_images.png",
+        "original_name": "images.png",
+        "time": "2026-04-27 09:37:34"
+    }
+]

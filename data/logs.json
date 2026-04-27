@@ -1,0 +1,14 @@
+[
+    {
+        "message": "Dr. Sarah Smith was approved.",
+        "time": "2026-03-28 09:15"
+    },
+    {
+        "message": "Appointment appt_69c758432c4a0 was cancelled.",
+        "time": "2026-03-28 08:30"
+    },
+    {
+        "message": "User 'johndoe' was deleted.",
+        "time": "2026-03-27 14:20"
+    }
+]
